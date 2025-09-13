@@ -1,0 +1,45 @@
+./
+  .gitignore (60 bytes)
+  .npmrc (45 bytes)
+  README.md (1686 bytes)
+  next-env.d.ts (137 bytes)
+  next.config.mjs (128 bytes)
+  package-lock.json (599 bytes)
+  package.json (519 bytes)
+  postcss.config.mjs (66 bytes)
+  tailwind.config.ts (531 bytes)
+  tsconfig.json (598 bytes)
+  vercel.json (116 bytes)
+app/
+  globals.css (612 bytes)
+  layout.tsx (1776 bytes)
+  not-found.tsx (312 bytes)
+  page.tsx (1897 bytes)
+  sitemap.ts (326 bytes)
+app/contato/
+    page.tsx (367 bytes)
+app/sobre/
+    page.tsx (296 bytes)
+app/robots.txt/
+    route.ts (178 bytes)
+app/api/
+app/api/health/
+      route.ts (90 bytes)
+components/
+  Banner.tsx (376 bytes)
+  Faq.tsx (784 bytes)
+  VehicleForm.tsx (5140 bytes)
+public/
+  favicon.png (271 bytes)
+public/images/
+    hero-1920x640.png (5503 bytes)
+    og-1200x630.png (3993 bytes)
+public/data/
+    banco-de-dados.json (129359 bytes)
+    baterias.json (2 bytes)
+    car-logos.json (1402 bytes)
+    catalogo.json (2 bytes)
+    cidades.json (987 bytes)
+.github/
+.github/workflows/
+    ci.yml (311 bytes)

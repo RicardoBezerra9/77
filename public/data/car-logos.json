@@ -1,0 +1,98 @@
+[
+  {
+    "brand": "Audi",
+    "file": "audi.svg"
+  },
+  {
+    "brand": "Bmw",
+    "file": "bmw.svg"
+  },
+  {
+    "brand": "Caoachery",
+    "file": "caoachery.svg"
+  },
+  {
+    "brand": "Chevrolet",
+    "file": "chevrolet.svg"
+  },
+  {
+    "brand": "Citroen",
+    "file": "citroen.svg"
+  },
+  {
+    "brand": "Dodge",
+    "file": "dodge.svg"
+  },
+  {
+    "brand": "Fiat",
+    "file": "fiat.svg"
+  },
+  {
+    "brand": "Ford",
+    "file": "ford.svg"
+  },
+  {
+    "brand": "Generic-car",
+    "file": "generic-car.svg"
+  },
+  {
+    "brand": "Honda",
+    "file": "honda.svg"
+  },
+  {
+    "brand": "Hyundai",
+    "file": "hyundai.svg"
+  },
+  {
+    "brand": "Jeep",
+    "file": "jeep.svg"
+  },
+  {
+    "brand": "Landrover",
+    "file": "landrover.svg"
+  },
+  {
+    "brand": "Mercedesbenz",
+    "file": "mercedesbenz.svg"
+  },
+  {
+    "brand": "Mitsubishi",
+    "file": "mitsubishi.svg"
+  },
+  {
+    "brand": "Nissan",
+    "file": "nissan.svg"
+  },
+  {
+    "brand": "Peugeot",
+    "file": "peugeot.svg"
+  },
+  {
+    "brand": "Ram",
+    "file": "ram.svg"
+  },
+  {
+    "brand": "Renault",
+    "file": "renault.svg"
+  },
+  {
+    "brand": "Suzuki",
+    "file": "suzuki.svg"
+  },
+  {
+    "brand": "Toyota",
+    "file": "toyota.svg"
+  },
+  {
+    "brand": "Troller",
+    "file": "troller.svg"
+  },
+  {
+    "brand": "Volkswagen",
+    "file": "volkswagen.svg"
+  },
+  {
+    "brand": "Volvo",
+    "file": "volvo.svg"
+  }
+]
